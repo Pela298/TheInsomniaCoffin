@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Insomnia Coffin</title>
+    <link rel="icon" href="IMG/icon2.png">
+    <link rel="stylesheet" href="data.css">
+</head>
+<body>
+    
+<audio id="background-audio" src="AUDIO/zelda.mp3" loop></audio>
+
+<!-- Botón para activar/desactivar la música -->
+<button id="toggle-music" onclick="toggleMusic()"></button>
+    
+    <header>
+    <div class="video-header">
+            <video autoplay muted loop id="video-background">
+                <source src="VIDEO/mono.mp4" type="video/mp4">
+            </video>
+            <nav>
+                <ul>
+                    <li><a href="2.html">Inicio</a></li>
+                    <li>
+                        <a href="#" onmouseover="showAlphabet()" onmouseout="hideAlphabet()">Filtro</a>
+                        <div id="alphabet" class="alphabet-menu" onmouseover="keepAlphabetVisible()" onmouseout="hideAlphabet()">
+                            <!-- Generar las letras A-Z como opciones -->
+                            <a href="#" onclick="resetFilter()">#</a>
+                            <a href="#" onclick="filterByLetter('A')">A</a>
+                            <a href="#" onclick="filterByLetter('B')">B</a>
+                            <a href="#" onclick="filterByLetter('C')">C</a>
+                            <a href="#" onclick="filterByLetter('D')">D</a>
+                            <a href="#" onclick="filterByLetter('E')">E</a>
+                            <a href="#" onclick="filterByLetter('F')">F</a>
+                            <a href="#" onclick="filterByLetter('G')">G</a>
+                            <a href="#" onclick="filterByLetter('H')">H</a>
+                            <a href="#" onclick="filterByLetter('I')">I</a>
+                            <a href="#" onclick="filterByLetter('J')">J</a>
+                            <a href="#" onclick="filterByLetter('K')">K</a>
+                            <a href="#" onclick="filterByLetter('L')">L</a>
+                            <a href="#" onclick="filterByLetter('M')">M</a>
+                            <a href="#" onclick="filterByLetter('N')">N</a>
+                            <a href="#" onclick="filterByLetter('O')">O</a>
+                            <a href="#" onclick="filterByLetter('P')">P</a>
+                            <a href="#" onclick="filterByLetter('Q')">Q</a>
+                            <a href="#" onclick="filterByLetter('R')">R</a>
+                            <a href="#" onclick="filterByLetter('S')">S</a>
+                            <a href="#" onclick="filterByLetter('T')">T</a>
+                            <a href="#" onclick="filterByLetter('U')">U</a>
+                            <a href="#" onclick="filterByLetter('V')">V</a>
+                            <a href="#" onclick="filterByLetter('W')">W</a>
+                            <a href="#" onclick="filterByLetter('X')">X</a>
+                            <a href="#" onclick="filterByLetter('Y')">Y</a>
+                            <a href="#" onclick="filterByLetter('Z')">Z</a>
+                        </div>
+                    </li>
+                    <li><a href="help.html">Ayuda</a></li>
+                </ul>
+            </nav>
+            
+    </header>
+    <main>
+        <section class="portada" onclick="playAudio()">
+            <div class="imagen"></div>
+            <div class="titulo">
+                <h1><p>The Insomnia Coffin</p></h1>
+            </div>
+        </section>
+        <section class="informacion">
+            <div class="mini-caja" onclick="location.href='under.html'">
+                <img src="IMG/Undertale.png" alt="Undertale" class="mini-imagen"> <!-- undertale -->
+                <h3 class="mini-titulo">Undertale</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='hollow.html'">
+                <img src="IMG/hollow.png" alt="Hollow" class="mini-imagen"> <!-- Hollow  -->
+                <h3 class="mini-titulo">Hollow Knight</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='isaac.html'">
+                <img src="IMG/isacc.png" alt="Isacc" class="mini-imagen"> <!-- isacc -->
+                <h3 class="mini-titulo">The Binding of Isaac</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='rim.html'">
+                <img src="IMG/rim.png" alt="Undertale" class="mini-imagen"> <!-- rim -->
+                <h3 class="mini-titulo">Rim World</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='factorio.html'">
+                <img src="IMG/factorio.png" alt="Undertale" class="mini-imagen"> <!-- factorio -->
+                <h3 class="mini-titulo">Factorio</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='pvz.html'">
+                <img src="IMG/pvz.png" alt="Undertale" class="mini-imagen"> <!-- pvz -->
+                <h3 class="mini-titulo">Plants Vs. Zombies</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='kz.html'">
+                <img src="IMG/kz.png" alt="Undertale" class="mini-imagen"> <!-- katana z -->
+                <h3 class="mini-titulo">Katana Zero</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/hello.png" alt="Undertale" class="mini-imagen"> <!-- hello neighbor -->
+                <h3 class="mini-titulo">Hello Neighbor Alpha 1</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/terraria.png" alt="Undertale" class="mini-imagen"> <!-- terraria -->
+                <h3 class="mini-titulo">Terraria</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/fnafw.png" alt="Undertale" class="mini-imagen"> <!-- fnaf world -->
+                <h3 class="mini-titulo">FNAF World</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/bendy.png" alt="Undertale" class="mini-imagen"> <!-- batim -->
+                <h3 class="mini-titulo">Bendy And The Ink Machine</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/doom.png" alt="Undertale" class="mini-imagen"> <!-- doom -->
+                <h3 class="mini-titulo">DOOM</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/l4d2.png" alt="Undertale" class="mini-imagen"> <!-- left 4 dead 2 -->
+                <h3 class="mini-titulo">Left 4 Dead 2</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/4.png" alt="Undertale" class="mini-imagen"> <!-- resident evil 4 -->
+                <h3 class="mini-titulo">Resident Evil 4</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/stick.png" alt="Undertale" class="mini-imagen"> <!-- sword with sauce -->
+                <h3 class="mini-titulo">Sword With Sauce</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/enter.png" alt="Undertale" class="mini-imagen"> <!-- enter dungeons -->
+                <h3 class="mini-titulo">Enter The Gungeons</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/geo.png" alt="Undertale" class="mini-imagen"> <!-- geometry -->
+                <h3 class="mini-titulo">Geometry Dash</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/muse.png" alt="Undertale" class="mini-imagen"> <!-- muse dash -->
+                <h3 class="mini-titulo">Muse Dash</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/boris.png" alt="Undertale" class="mini-imagen"> <!-- boris -->
+                <h3 class="mini-titulo">Boris And The Dark Survival</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/tjoc.png" alt="Undertale" class="mini-imagen"> <!-- tjoc -->
+                <h3 class="mini-titulo">The Joy Of Creation</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/tjoch.png" alt="Undertale" class="mini-imagen"> <!-- tjoc halloween -->
+                <h3 class="mini-titulo">TJOC Halloween Edition</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/gta.png" alt="Undertale" class="mini-imagen"> <!-- gta sa -->
+                <h3 class="mini-titulo">GTA San Andreas Portable Edition</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/yandere.png" alt="Undertale" class="mini-imagen"> <!-- yandere -->
+                <h3 class="mini-titulo">Yandere Simulator</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/btt.png" alt="Undertale" class="mini-imagen"> <!-- badtimetrio -->
+                <h3 class="mini-titulo">Bad Time Trio</h3>
+            </div>
+            <div class="mini-caja" onclick="location.href='Undertale.php'">
+                <img src="IMG/coneja.png" alt="Undertale" class="mini-imagen"> <!-- grafitti groovin (fnf) -->
+                <h3 class="mini-titulo">Grafitti Groovin</h3>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Diti</p>
+    </footer>
+    <!-- Audio Element -->
+    <audio id="audio" src="AUDIO/laestatua.mp3"></audio>
+
+    <!-- Script to handle the audio play -->
+   
+   <script>
+        function playAudio() {
+            var audio = document.getElementById("audio");
+            audio.play();
+        }
+        
+    </script>
+    <script>
+    var isPlaying = false; // Variable to track if the music is playing
+    var audio = document.getElementById("background-audio");
+    var toggleButton = document.getElementById("toggle-music");
+
+    function toggleMusic() {
+        if (isPlaying) {
+            audio.pause();
+            toggleButton.style.backgroundImage = "url('IMG/muted.png')"; // Imagen de play
+        } else {
+            audio.play();
+            toggleButton.style.backgroundImage = "url('IMG/desmuted.png')"; // Imagen de pausa
+        }
+        isPlaying = !isPlaying;
+    }
+
+    // Mostrar y ocultar el menú de letras
+function showAlphabet() {
+    document.getElementById("alphabet").style.display = "block";
+}
+
+function hideAlphabet() {
+    document.getElementById("alphabet").style.display = "none";
+}
+
+function keepAlphabetVisible() {
+    document.getElementById("alphabet").style.display = "block";
+}
+
+// Filtrar juegos por letra
+function filterByLetter(letter) {
+    const games = document.querySelectorAll(".mini-caja");
+    games.forEach(game => {
+        const title = game.querySelector(".mini-titulo").innerText;
+        if (title.startsWith(letter)) {
+            game.style.display = "block";
+        } else {
+            game.style.display = "none";
+        }
+    });
+}
+// Función para reiniciar el filtro y mostrar todos los juegos
+function resetFilter() {
+    const games = document.querySelectorAll(".mini-caja");
+    games.forEach(game => {
+        game.style.display = "block"; // Mostrar todos los juegos
+    });
+}
+
+</script>
+
+</body>
+</html>

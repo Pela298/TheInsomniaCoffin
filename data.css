@@ -1,0 +1,194 @@
+body {
+    background-image: url(IMG/mainkratemp.jpg);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    position: static;
+    height: 300px;
+}
+
+.video-header {
+    position: relative;
+    height: 40%;
+    overflow: hidden;
+}
+
+#video-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+header nav {
+    position: relative;
+    z-index: 1;
+}
+
+header nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+}
+
+header nav ul li {
+    margin-top: 43px;
+    margin-right: 20px;
+}
+
+header nav a {
+    color: #333;
+    text-decoration: none;
+    font-size: 30px;
+    padding: 10px;
+    transition: color 0.3s;
+}
+
+header nav a:hover {
+    color: #f3b148;
+}
+
+main {
+    margin-top: 30px;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.portada {
+    margin-top: -300px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+}
+
+.portada .imagen {
+    width: 240px;
+    margin-right: 190px;
+    background-image: url(IMG/port1.png);
+    background-size: cover;
+    background-position: center;
+    height: 100px;
+}
+
+.portada .imagen:hover {
+    background-image: url(IMG/port2.png);
+}
+
+.portada .titulo {
+    width: 70%;
+    margin-right: 250px;
+}
+
+.portada .titulo h1 {
+    font-size: 36px;
+}
+
+.informacion {
+    margin-top: -100px;
+    background-color: transparent;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: 1100px;
+    padding: 20px;
+}
+
+footer {
+    background-color: #333;
+    color: #fff;
+    padding: 1em;
+    text-align: center;
+    clear: both;
+    margin-top: 80px;
+}
+
+.mini-caja {
+    background-color: black;
+    border: 2px solid #fff;
+    width: 180px;
+    height: 165px;
+    text-align: center;
+    margin: 20px;
+    cursor: pointer;
+    transition: transform 0.6s;
+    flex-basis: calc(20% - 50px);
+    box-shadow: 5px 5px 15px grey;
+}
+
+.mini-caja:hover {
+    transform: scale(1.05);
+}
+
+.mini-imagen {
+    width: 57%;
+    height: 100px;
+    margin-top: 5px;
+    object-fit: cover;
+}
+
+.mini-titulo {
+    font-size: 18px;
+    color: #fff;
+    margin-top: 10px;
+}
+
+#toggle-music {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 30px;
+    height: 30px;
+    background-color: transparent;
+    background-repeat: no-repeat;
+    background-size: contain;
+    border: none;
+    cursor: pointer;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    z-index: 1000;
+    background-image: url('IMG/muted.png');
+}
+
+#toggle-music:hover {
+    background-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Estilos para el menú del abecedario */
+.alphabet-menu {
+    display: none;
+    position: absolute;
+    background-color: #333;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.3);
+    z-index: 2;
+    margin-left: -320px;
+}
+
+.alphabet-menu a {
+    color: white;
+    text-decoration: none;
+    padding: 5px;
+    margin: 2px;
+    display: inline-block;
+    transition: color 0.3s;
+    font-size: 15px; /* Tamaño de letra más pequeño */
+}
+
+.alphabet-menu a:hover {
+    color: #f3b148;
+}

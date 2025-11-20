@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hollow Knight</title>
+    <link rel="icon" href="IMG/icon2.png">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <audio id="background-audio" src="AUDIO/Hollow Knight OST.mp3" loop></audio>
+
+    <!-- Botón para activar/desactivar la música -->
+    <button id="toggle-music" onclick="toggleMusic()"></button>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="2.html">Inicio</a></li>
+                <li><a href="https://www.mediafire.com/file/u75a6vfktje5508/Hollow_Knight.rar/file">Descargar</a></li>
+                <li><a href="help.html">Ayuda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="informacion">
+            <img src="IMG/hollow.png" alt="Descripción de la imagen" class="imagen-informacion">
+            <h1 class="titulo-informacion">Hollow Knight</h1>
+            <section class="precent">
+                <img src="IMG/viejo.png">
+            </section>
+            <br>
+            Hollow Knight es un videojuego de acción y aventuras desarrollado por el estudio independiente Team Cherry, lanzado en 2017. Ambientado en el vasto y misterioso mundo subterráneo de Hallownest, el jugador controla a un pequeño caballero insectoide que explora una serie de reinos antiguos y en ruinas, llenos de secretos, enemigos y desafíos.<br><br>
+
+El juego se basa en el estilo Metroidvania, lo que significa que el mundo está interconectado, y el jugador desbloquea nuevas áreas y habilidades a medida que avanza. El combate es en tiempo real, con un enfoque en la precisión y el uso de habilidades especiales, mientras que la exploración se centra en descubrir caminos ocultos y resolver acertijos.<br><br>
+
+La historia es oscura y enigmática, revelada principalmente a través de la exploración y las interacciones con personajes secundarios. El protagonista debe desentrañar los secretos del reino caído de Hallownest y enfrentarse a poderosas criaturas y entidades en su viaje.<br><br>
+
+Con su estilo artístico dibujado a mano, su atmósfera melancólica, y su desafiante jugabilidad, Hollow Knight ha sido elogiado por la profundidad de su mundo, su diseño meticuloso, y su hermosa banda sonora, convirtiéndose en uno de los títulos indie más aclamados de su época.<br>
+<br><br>
+            <section class="fc">
+                <h2>Ficha Técnica</h2>
+            </section>
+            <section class="inffc">
+                <h3>
+                    <ul>
+                        <li>Plataforma: PC</li>
+                        <li>Peso Total: 1.79 GB</li>
+                        <li>Formato: Portable</li>
+                        <li>Fecha De Estreno: 24 de febrero de 2017</li>
+                        <li>Fecha De Actualización: 7 de junio de 2021</li>
+                        <li>Texto: Español</li>
+                        <li>Audio: Hay audio?</li>
+                        <li>Comprar En Steam:&nbsp;<a href="https://store.steampowered.com/app/367520/Hollow_Knight/?l=spanish" 
+                            target="_blank" rel="noopener">https://store.steampowered.com/app/367520/Hollow_Knight/?l=spanish</a></li>
+                    </ul>
+                </h3>
+            </section>
+            <section class="t">
+                <h2>Trailer</h2>
+                <a href="https://youtu.be/nSPJXlYjENE?si=7h8QV5IBQWU4OqVL" 
+                target="_blank" rel="noopener">https://youtu.be/nSPJXlYjENE?si=7h8QV5IBQWU4OqVL</a>
+                <video width="560" height="315" controls>
+                    <source src="VIDEO/Hollow Knight - Trailer.mp4" type="video/mp4">
+                </video>
+            </section>
+            <section class="version">
+                <h3>Esta versión incluye</h3>
+                <h4>
+                    <ul>
+                        <li>Juego base</li>
+                        <li>Hidden Dream</li>
+                        <li>The Grimm Troupe</li>
+                        <li>LifeBlood</li>
+                        <li>GodMaster</li>
+                    </ul>
+                </h4>
+            </section>
+            <section class="t">
+                <h2>Requisitos del sistema</h2>
+            </section>
+                <section class="inffc">
+                    <h3>Minimo
+                        <ul>
+                            <li>SO *: Windows 7</li>
+                            <li>Procesador: Intel Core 2 Duo E5200</li>
+                            <li>Memoria: 4 GB de RAM</li>
+                            <li>Gráficos: GeForce 9800GTX+ (1GB)</li>
+                            <li>DirectX: Versión 10</li>
+                            <li>Almacenamiento: 9 GB de espacio disponible</li>
+                            <li>Adicional: 1080p, 16:9 recommended</li>
+                        </ul>
+                        Recomendado
+                        <ul>
+                            <li>SO *: Windows 10</li>
+                            <li>Procesador: Intel Core i5</li>
+                            <li>Memoria: 8 GB de RAM</li>
+                            <li>Gráficos: GeForce GTX 560</li>
+                            <li>DirectX: Versión 11</li>
+                            <li>Almacenamiento: 9 GB de espacio disponible</li>
+                            <li>Adicional: 1080p, 16:9 recommended</li>
+                        </ul>
+                    </h3>
+                </section>
+                <section class="t">
+                    <h2>Descargar</h2>
+                </section>
+                <div class="download-button-container">
+                    <a href="https://www.mediafire.com/file/u75a6vfktje5508/Hollow_Knight.rar/file" target="_blank" class="download-button">
+                        <img src="IMG/mediafire-wordmark-1.svg" alt="Icono de descarga" class="button-icon">
+                    </a>
+                </div>                
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Diti</p>
+    </footer>
+    <script>
+        var isPlaying = false; // Variable to track if the music is playing
+    var audio = document.getElementById("background-audio");
+    var toggleButton = document.getElementById("toggle-music");
+
+    function toggleMusic() {
+        if (isPlaying) {
+            audio.pause();
+            toggleButton.style.backgroundImage = "url('IMG/muted.png')"; // Imagen de play
+        } else {
+            audio.play();
+            toggleButton.style.backgroundImage = "url('IMG/desmuted.png')"; // Imagen de pausa
+        }
+        isPlaying = !isPlaying;
+    }
+    </script>
+</body>
+</html>

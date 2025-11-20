@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PvZ</title>
+    <link rel="icon" href="IMG/icon2.png">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <audio id="background-audio" src="AUDIO/Zombies on Your Lawn MUSIC VIDEO (HD 60fps) - Plants vs. Zombies Ending Credits Song - supershigi (youtube).mp3" loop></audio>
+
+    <!-- Botón para activar/desactivar la música -->
+    <button id="toggle-music" onclick="toggleMusic()"></button>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="2.html">Inicio</a></li>
+                <li><a href="https://www.mediafire.com/file/ta0m4hb3rf7qu6k/Plantas_VS_Zombies_Repack.rar/file">Descargar</a></li>
+                <li><a href="help.html">Ayuda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="informacion">
+            <img src="IMG/pvz.png" alt="Descripción de la imagen" class="imagen-informacion">
+            <h1 class="titulo-informacion">Plants Vs Zombies</h1>
+            <section class="precent">
+                <img src="IMG/pvzpre.png">
+            </section>
+            <br>
+            Plants vs. Zombies es un videojuego de defensa de torres desarrollado por PopCap Games y lanzado en 2009. El jugador debe defender su casa de hordas de zombis utilizando un arsenal de plantas con habilidades únicas, colocadas estratégicamente en un jardín dividido en filas. Cada tipo de planta tiene características específicas, como atacar, ralentizar, o bloquear a los zombis, mientras que cada zombi tiene sus propias habilidades y resistencias.<br><br>
+
+La mecánica principal consiste en recolectar luz solar (un recurso limitado) para plantar y fortalecer la defensa en cada fila, anticipando la llegada de diferentes tipos de zombis con habilidades variadas, como escalar o protegerse con objetos. El juego ofrece una curva de dificultad creciente, introduciendo nuevas plantas, zombis, y desafíos en cada nivel.<br><br>
+
+Con su combinación de estrategia, humor y diseño visual accesible, Plants vs. Zombies se convirtió en un éxito inmediato, destacándose por su adictiva jugabilidad y su estilo amigable para todas las edades. La fórmula del juego inspiró numerosas secuelas y versiones, convirtiéndose en uno de los títulos más icónicos y queridos en el género de defensa de torres.<br><br>
+            <section class="fc">
+                <h2>Ficha Técnica</h2>
+            </section>
+            <section class="inffc">
+                <h3>
+                    <ul>
+                        <li>Plataforma: PC</li>
+                        <li>Peso Total: 40 MB</li>
+                        <li>Formato: Portable</li>
+                        <li>Fecha De Estreno: 5 de mayo de 2009</li>
+                        <li>Texto: Español</li>
+                        <li>Audio: webiwabo</li>
+                        <li>Comprar En Steam:<br><a href="https://store.steampowered.com/app/3590/Plants_vs_Zombies_GOTY_Edition/?l=latam" 
+                            target="_blank" rel="noopener">https://store.steampowered.com/app/3590/Plants_vs_Zombies_GOTY_Edition/?l=latam</a></li>
+                    </ul>
+                </h3>
+            </section>
+            <section class="t">
+                <h2>Trailer</h2>
+                <a href="https://youtu.be/CHAbHz8iYHc?si=q7MdFxOfrg7qGChh" 
+                target="_blank" rel="noopener">https://youtu.be/CHAbHz8iYHc?si=q7MdFxOfrg7qGChh</a>
+                <video width="560" height="315" controls>
+                    <source src="VIDEO/Plants vs. Zombies Game Trailer.mp4" type="video/mp4">
+                </video>
+            </section>
+            <section class="version">
+                <h3>Esta versión incluye</h3>
+                <h4>
+                    <ul>
+                        <li>Juego base</li>
+                    </ul>
+                </h4>
+            </section>
+            <section class="t">
+                <h2>Requisitos del sistema</h2>
+            </section>
+                <section class="inffc">
+                    <h3>Minimo
+                        <ul>
+                            <li>SO *: Windows xp</li>
+                            <li>Memoria: 512 MB de RAM</li>
+                        </ul>
+                    </h3>
+                </section>
+                <section class="t">
+                    <h2>Descargar</h2>
+                </section>
+                <div class="download-button-container">
+                    <a href="https://www.mediafire.com/file/ta0m4hb3rf7qu6k/Plantas_VS_Zombies_Repack.rar/file" target="_blank" class="download-button">
+                        <img src="IMG/mediafire-wordmark-1.svg" alt="Icono de descarga" class="button-icon">
+                    </a>
+                </div>                
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Diti</p>
+    </footer>
+    <script>
+        var isPlaying = false; // Variable to track if the music is playing
+    var audio = document.getElementById("background-audio");
+    var toggleButton = document.getElementById("toggle-music");
+
+    function toggleMusic() {
+        if (isPlaying) {
+            audio.pause();
+            toggleButton.style.backgroundImage = "url('IMG/muted.png')"; // Imagen de play
+        } else {
+            audio.play();
+            toggleButton.style.backgroundImage = "url('IMG/desmuted.png')"; // Imagen de pausa
+        }
+        isPlaying = !isPlaying;
+    }
+    </script>
+</body>
+</html>

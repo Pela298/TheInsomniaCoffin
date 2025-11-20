@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Undertale</title>
+    <link rel="icon" href="IMG/icon2.png">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <audio id="background-audio" src="AUDIO/ybf.mp3" loop></audio>
+
+<!-- Botón para activar/desactivar la música -->
+<button id="toggle-music" onclick="toggleMusic()"></button>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="2.html">Inicio</a></li>
+                <li><a href="https://www.mediafire.com/file/b4te1841bgx2o8x/Undertale.rar/file">Descargar</a></li>
+                <li><a href="help.html">Ayuda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="informacion">
+            <img src="IMG/Undertale.png" alt="Descripción de la imagen" class="imagen-informacion">
+            <h1 class="titulo-informacion">Undertale</h1>
+            <section class="precent">
+                <img src="IMG/flowey.png">
+            </section>
+            <br>
+            Undertale es un videojuego de rol independiente desarrollado por Toby Fox, lanzado en 2015. La historia sigue a un niño humano que cae en un mundo subterráneo habitado por monstruos. 
+            A lo largo del juego, el jugador debe guiar al protagonista a través de diversos entornos, resolver acertijos y enfrentar a varios enemigos.<br><br>
+            Lo que distingue a Undertale de otros RPGs es su sistema de combate único, donde el jugador puede optar por luchar o negociar con los enemigos. Esto permite jugar el juego sin matar a ningún 
+            adversario, lo que afecta el desarrollo de la trama y el final del juego. Hay tres rutas principales según las decisiones del jugador: Ruta Pacifista, Ruta Neutral y Ruta Genocida, cada una con 
+            historias y desenlaces diferentes.<br><br>
+            El juego es conocido por su humor, personajes carismáticos, banda sonora excepcional y por romper la "cuarta pared", interactuando de manera sorprendente con el jugador. La experiencia emocional 
+            varía desde momentos divertidos hasta instantes profundos y conmovedores, lo que lo ha convertido en un título de culto con una gran base de seguidores.
+            <br><br>
+            <section class="fc">
+                <h2>Ficha Técnica</h2>
+            </section>
+            <section class="inffc">
+                <h3>
+                    <ul>
+                        <li>Plataforma: PC</li>
+                        <li>Peso Total: 131 MB</li>
+                        <li>Formato: Portable</li>
+                        <li>Fecha De Estreno: 15 de septiembre de 2015</li>
+                        <li>Fecha De Actualización: 21 de enero de 2016</li>
+                        <li>Texto: Español</li>
+                        <li>Audio: Hay audio?</li>
+                        <li>Comprar En Steam:&nbsp;<a href="http://store.steampowered.com/app/391540/Undertale/?l=spanish" 
+                            target="_blank" rel="noopener">http://store.steampowered.com/app/391540/Undertale/?l=spanish</a></li>
+                    </ul>
+                </h3>
+            </section>
+            <section class="t">
+                <h2>Trailer</h2>
+                <a href="https://youtu.be/1Hojv0m3TqA?si=gjOBqJaZEWEND1Dh" 
+                target="_blank" rel="noopener">https://youtu.be/1Hojv0m3TqA?si=gjOBqJaZEWEND1Dh</a>
+                <video width="560" height="315" controls>
+                    <source src="VIDEO/undert.mp4" type="video/mp4">
+                    Tu navegador no soporta el elemento de video.
+                </video>
+            </section>
+            <section class="version">
+                <h3>Esta versión incluye</h3>
+                <h4>
+                    <ul>
+                        <li>Juego base</li>
+                    </ul>
+                </h4>
+            </section>
+            <section class="t">
+                <h2>Requisitos del sistema</h2>
+            </section>
+                <section class="inffc">
+                    <h3>
+                        <ul>
+                            <li>SO *: Windows XP, Vista, 7, or 10.</li>
+                            <li>Procesador: 2GHz+</li>
+                            <li>Memoria: 3 GB de RAM.</li>
+                            <li>Gráficos: 512MB.</li>
+                            <li>Almacenamiento: 200 MB de espacio disponible.</li>
+                        </ul>
+                    </h3>
+                </section>
+                <section class="t">
+                    <h2>Descargar</h2>
+                </section>
+                <div class="download-button-container">
+                    <a href="https://www.mediafire.com/file/b4te1841bgx2o8x/Undertale.rar/file" target="_blank" class="download-button">
+                        <img src="IMG/mediafire-wordmark-1.svg" alt="Icono de descarga" class="button-icon">
+                    </a>
+                </div>                
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Diti</p>
+    </footer>
+    <script>
+        var isPlaying = false; // Variable to track if the music is playing
+    var audio = document.getElementById("background-audio");
+    var toggleButton = document.getElementById("toggle-music");
+
+    function toggleMusic() {
+        if (isPlaying) {
+            audio.pause();
+            toggleButton.style.backgroundImage = "url('IMG/muted.png')"; // Imagen de play
+        } else {
+            audio.play();
+            toggleButton.style.backgroundImage = "url('IMG/desmuted.png')"; // Imagen de pausa
+        }
+        isPlaying = !isPlaying;
+    }
+    </script>
+</body>
+</html>

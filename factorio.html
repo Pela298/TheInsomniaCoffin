@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factorio</title>
+    <link rel="icon" href="IMG/icon2.png">
+    <link rel="stylesheet" href="games.css">
+</head>
+<body>
+    <audio id="background-audio" src="AUDIO/Factorio 1.1 OST - Main Menu - DireSheep (youtube).mp3" loop></audio>
+
+    <!-- Botón para activar/desactivar la música -->
+    <button id="toggle-music" onclick="toggleMusic()"></button>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="2.html">Inicio</a></li>
+                <li><a href="https://www.mediafire.com/file/y9tcq5g8tx8j1q6/Factorioi.rar/file">Descargar</a></li>
+                <li><a href="help.html">Ayuda</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <section class="informacion">
+            <img src="IMG/factorio.png" alt="Descripción de la imagen" class="imagen-informacion">
+            <h1 class="titulo-informacion">Factorio</h1>
+            <section class="precent">
+                <img src="IMG/factoriopre.png">
+            </section>
+            <br>
+            Factorio es un videojuego de construcción y gestión desarrollado por Wube Software, lanzado oficialmente en 2020 tras varios años en acceso anticipado. El jugador toma el rol de un ingeniero que ha aterrizado en un planeta alienígena con el objetivo de construir una planta industrial avanzada y automatizada para fabricar una nave espacial y regresar a casa.<br><br>
+
+El juego comienza de manera simple, recolectando recursos manualmente, pero rápidamente escala a sistemas de producción complejos donde el jugador debe diseñar y optimizar líneas de ensamblaje, transporte de materiales, y procesamiento de recursos. La automatización es el núcleo de Factorio, donde cada recurso y proceso puede (y debe) ser optimizado y escalado para crear una mega-fábrica eficiente. Sin embargo, la contaminación generada por la fábrica atrae a criaturas alienígenas, quienes atacan las instalaciones, añadiendo un componente de defensa y estrategia.<br><br>
+
+Factorio es famoso por su profundidad estratégica, sus posibilidades casi infinitas de optimización y sus sistemas interconectados que permiten a los jugadores diseñar soluciones ingeniosas. La jugabilidad combina simulación de producción, planificación espacial y defensa táctica, dando lugar a una experiencia adictiva que reta al jugador a crear fábricas cada vez más sofisticadas y eficientes.><br><br>
+            <section class="fc">
+                <h2>Ficha Técnica</h2>
+            </section>
+            <section class="inffc">
+                <h3>
+                    <ul>
+                        <li>Plataforma: PC</li>
+                        <li>Peso Total: 1.3 GB</li>
+                        <li>Formato: Portable</li>
+                        <li>Fecha De Estreno: 14 de agosto de 2020</li>
+                        <li>Fecha De Actualización: 5 de noviembre de 2024</li>
+                        <li>Comprar En Steam:&nbsp;<a href="https://store.steampowered.com/app/427520/Factorio/" 
+                            target="_blank" rel="noopener">https://store.steampowered.com/app/427520/Factorio/</a></li>
+                    </ul>
+                </h3>
+            </section>
+            <section class="t">
+                <h2>Trailer</h2>
+                <a href="https://youtu.be/J8SBp4SyvLc?si=GnSKbQX8ugPSReBU" 
+                target="_blank" rel="noopener">https://youtu.be/J8SBp4SyvLc?si=GnSKbQX8ugPSReBU</a>
+                <video width="560" height="315" controls>
+                    <source src="VIDEO/Factorio - Trailer 2020.mp4" type="video/mp4">
+                </video>
+            </section>
+            <section class="version">
+                <h3>Esta versión incluye</h3>
+                <h4>
+                    <ul>
+                        <li>Juego base</li>
+                        <li>Space Age</li>
+                    </ul>
+                </h4>
+            </section>
+            <section class="t">
+                <h2>Requisitos del sistema</h2>
+            </section>
+                <section class="inffc">
+                    <h3>Minimo
+                        <ul>
+                            <li>SO *: Windows 10, 8, 7, Vista, XP. (64 Bit)</li>
+                            <li>Procesador: Dual core 1.5Ghz</li>
+                            <li>Memoria: 4 GB de RAM</li>
+                            <li>Gráficos: 512MB Video Memory</li>
+                            <li>Almacenamiento: 1 GB de espacio disponible</li>
+                        </ul>
+                        Recomendado
+                        <ul>
+                            <li>SO *: Windows 10, 8, 7 (64 Bit)</li>
+                            <li>Procesador: Quad core 2.5Ghz</li>
+                            <li>Memoria: 8 GB de RAM</li>
+                            <li>Gráficos: 2GB Video memory0</li>
+                            <li>Almacenamiento: 1 GB de espacio disponible</li>
+                        </ul>
+                    </h3>
+                </section>
+                <section class="t">
+                    <h2>Descargar</h2>
+                </section>
+                <div class="download-button-container">
+                    <a href="https://www.mediafire.com/file/y9tcq5g8tx8j1q6/Factorioi.rar/file" target="_blank" class="download-button">
+                        <img src="IMG/mediafire-wordmark-1.svg" alt="Icono de descarga" class="button-icon">
+                    </a>
+                </div>                
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2024 Diti</p>
+    </footer>
+    <script>
+        var isPlaying = false; // Variable to track if the music is playing
+    var audio = document.getElementById("background-audio");
+    var toggleButton = document.getElementById("toggle-music");
+
+    function toggleMusic() {
+        if (isPlaying) {
+            audio.pause();
+            toggleButton.style.backgroundImage = "url('IMG/muted.png')"; // Imagen de play
+        } else {
+            audio.play();
+            toggleButton.style.backgroundImage = "url('IMG/desmuted.png')"; // Imagen de pausa
+        }
+        isPlaying = !isPlaying;
+    }
+    </script>
+</body>
+</html>
